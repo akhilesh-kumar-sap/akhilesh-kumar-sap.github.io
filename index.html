@@ -670,7 +670,7 @@ show();
 <section id="contact"><div class="w">
 <h2 class="rv">Planning an SAP program, or stuck in one?</h2><p class="rv">Message me on LinkedIn or by email about S/4HANA implementation, project recovery, SAP finance, or where AI can help in your SAP system.</p>
 <div class="cc rv"><div>LinkedIn<a href="https://www.linkedin.com/in/akhilesh-kumar-51181b14/">linkedin.com/in/akhilesh-kumar-51181b14</a><a class="b" href="https://www.linkedin.com/in/akhilesh-kumar-51181b14/">Message me on LinkedIn</a></div><div>Email<a href="mailto:akhilesh.kumar@highbartech.com">akhilesh.kumar@highbartech.com</a><a class="b" href="mailto:akhilesh.kumar@highbartech.com">Email me</a></div><div>Working across<strong>PAN India</strong></div></div>
-<footer><span>© 2026 Akhilesh Kumar</span><a class="hb hf" href="https://highbartechnocrat.com/contacts/"><img src="highbar-logo.webp" alt="Highbar Technocrat" width="480" height="122"></a><a href="#top">Back to top</a></footer>
+<footer><span>© 2026 Akhilesh Kumar</span><a class="hb hf" href="https://highbartechnocrat.com/contacts/"><img src="highbar-logo.webp" alt="Highbar Technocrat" width="480" height="122"></a><button type="button" id="ckb">Cookie choice</button><a href="#top">Back to top</a></footer>
 </div></section>
 
 
@@ -936,6 +936,29 @@ A('.rv').forEach(e=>{const n=[...e.parentNode.children].filter(x=>x.classList.co
 const ioSt=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;ioSt.disconnect();if(calm)return;A('[data-n]').forEach(el=>{const n=+el.dataset.n,end=el.textContent,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=k<1?Math.round(n*(1-(1-k)**3)):end;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})});ioSt.observe($('stats'));
 document.addEventListener('pointermove',e=>{const d=e.target.closest&&e.target.closest('.card');if(d){const r=d.getBoundingClientRect();d.style.setProperty('--x',e.clientX-r.left+'px');d.style.setProperty('--y',e.clientY-r.top+'px')}});
 }
+</script>
+<style>
+#ck{position:fixed;right:16px;bottom:16px;z-index:40;width:min(420px,calc(100vw - 32px));box-sizing:border-box;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 18px 50px -14px #020b1f66;font-size:16px;line-height:1.45}
+#ck[hidden]{display:none}#ck div{display:flex;gap:10px;margin-top:14px}
+#ck button{flex:1;min-height:44px;border-radius:99px;border:1px solid #1249b8;background:#fff;color:#1249b8;font:600 16px Figtree,Arial,sans-serif;cursor:pointer}
+#ckb{background:none;border:0;padding:0;color:#fff;font:inherit;text-decoration:underline;cursor:pointer}
+</style>
+<div id="ck" role="region" aria-label="Cookie choice" hidden>This page can use Google Analytics cookies to count visits and see which videos are watched. Is that fine with you?<div><button type="button" id="ckn">No, thanks</button><button type="button" id="cky">Yes, allow</button></div></div>
+<script>
+(()=>{const ID='G-62SF4Y5XWP',K='ck1',$=i=>document.getElementById(i);let on=0,v;
+const get=()=>{try{return localStorage.getItem(K)}catch(e){return null}},set=x=>{try{localStorage.setItem(K,x)}catch(e){}};
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+const start=()=>{window['ga-disable-'+ID]=false;if(on)return;on=1;gtag('js',new Date());gtag('config',ID,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.append(s)};
+const stop=()=>{window['ga-disable-'+ID]=true;document.cookie.split(';').forEach(c=>{const n=c.split('=')[0].trim();if(n.startsWith('_ga'))document.cookie=n+'=;max-age=0;path=/'})};
+const ev=(n,p)=>{if(on&&get()==='y')gtag('event',n,p)};
+v=get();if(v==='y')start();else if(v!=='n')$('ck').hidden=false;
+$('cky').onclick=()=>{set('y');$('ck').hidden=true;start()};
+$('ckn').onclick=()=>{set('n');$('ck').hidden=true;stop()};
+$('ckb').onclick=()=>{$('ck').hidden=false;$('ckn').focus()};
+let last='';$('vv').addEventListener('playing',()=>{const t=$('vt').textContent;if(t!==last){last=t;ev('video_play',{video_title:t})}});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const h=a.href;
+if(h.startsWith('mailto:'))ev('contact_click',{contact_type:'email'});else if(h.includes('linkedin.com'))ev('contact_click',{contact_type:'linkedin'});else if(h.includes('highbartechnocrat.com'))ev('contact_click',{contact_type:'highbar'});else if(/\.pdf$/.test(h))ev('playbook_open',{action:a.hasAttribute('download')?'download':'view'})});
+})()
 </script>
 </body>
 </html>
