@@ -5,41 +5,49 @@ WEBVTT
 An insurance policy expired last week. Did anyone notice?
 
 2
-00:00:04.597 --> 00:00:09.690
-The hub follows each policy, from the premium request to the claim and the accounts.
+00:00:04.597 --> 00:00:11.034
+One request flows through every step, from the premium payment to the policy, the claim and the reminder.
 
 3
 00:00:12.797 --> 00:00:17.378
 The dashboard shows what to pay, what is claimed, and what is about to expire.
 
 4
-00:00:17.578 --> 00:00:22.628
-Policies are counted by type, like motor, machinery, burglary and transit.
+00:00:17.578 --> 00:00:22.201
+Each payment request shows its amount, insured object and posting status.
 
 5
-00:00:22.828 --> 00:00:27.046
-Each claim has its status, the amount claimed, and its age in days.
+00:00:22.401 --> 00:00:27.451
+Policies are counted by type, like motor, machinery, burglary and transit.
 
 6
-00:00:27.246 --> 00:00:31.912
-Reminders go out at 60, 45, 30, 15 and 7 days.
+00:00:27.651 --> 00:00:32.360
+Fitness, permit, pollution and road tax papers are tracked in the same hub.
 
 7
-00:00:32.112 --> 00:00:36.138
-Payments and claims are matched with finance, so differences show up.
+00:00:32.560 --> 00:00:36.778
+Each claim has its status, the amount claimed, and its age in days.
 
 8
-00:00:36.338 --> 00:00:38.060
-No surprise expiry.
+00:00:36.978 --> 00:00:42.689
+Reminders go out at 60, 45, 30, 15 and 7 days, and on the last day.
 
 9
-00:00:38.110 --> 00:00:41.411
-Insurance, bonds and vehicle papers in one place.
+00:00:42.889 --> 00:00:46.915
+Payments and claims are matched with finance, so differences show up.
 
 10
-00:00:41.461 --> 00:00:43.311
-Claims do not get forgotten.
+00:00:47.115 --> 00:00:48.837
+No surprise expiry.
 
 11
-00:00:43.361 --> 00:00:49.264
+00:00:48.887 --> 00:00:50.865
+No separate tracker in Excel.
+
+12
+00:00:50.915 --> 00:00:54.365
+One place for insurance, bonds and vehicle papers.
+
+13
+00:00:54.415 --> 00:01:00.319
 Insurance and Compliance Hub. Stay covered, always. Talk to Highbar Technocrat today.
