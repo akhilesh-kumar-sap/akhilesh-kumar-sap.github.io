@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:06.211
+Your plant makes concrete every day. Can you trace one batch back to its cement and its cube test?
+
+2
+00:00:06.411 --> 00:00:11.119
+The mix, the production, the quality test and the sale are linked in SAP.
+
+3
+00:00:14.611 --> 00:00:19.298
+Sand, aggregate, cement and fly ash each get a quality check at the plant.
+
+4
+00:00:19.498 --> 00:00:24.313
+The mix recipe holds the quantity of each material for one cubic metre.
+
+5
+00:00:24.513 --> 00:00:28.262
+A production order is made for the grade and the quantity needed.
+
+6
+00:00:28.462 --> 00:00:33.235
+When concrete is made, the raw material is taken out of stock on the same order.
+
+7
+00:00:33.435 --> 00:00:37.247
+Slump, temperature and cube strength are checked against the limits.
+
+8
+00:00:37.447 --> 00:00:40.321
+The lab accepts the batch, with a quality score.
+
+9
+00:00:40.521 --> 00:00:44.910
+The concrete is then sold on a sales order, with the grade and the value.
+
+10
+00:00:45.110 --> 00:00:47.493
+One batch can be traced from end to end.
+
+11
+00:00:47.543 --> 00:00:49.329
+Stock moves with production.
+
+12
+00:00:49.379 --> 00:00:51.379
+Quality is checked before release.
+
+13
+00:00:51.429 --> 00:00:56.543
+RMC Plant. Good concrete, with proof. Talk to Highbar Technocrat today.
